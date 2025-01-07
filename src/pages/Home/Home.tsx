@@ -27,7 +27,7 @@ const Home = () => {
 
             <div className={styles.btn_box}>
               <a
-                href="./cv/IsraelKilday_CV_atualizado_G.docx"
+                href="./cv/blackmask.pdf"
                 download
                 className={styles.btn}
                 target="blank"
