@@ -1,10 +1,10 @@
-import React from 'react'
-import ReactDOM from 'react-dom/client'
-import App from './App.js'
-import './index.css'
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.js";
+import "./index.css";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
-import { register } from "swiper/element/bundle"
+import { register } from "swiper/element/bundle";
 
 register();
 import "swiper/css";
@@ -18,12 +18,11 @@ const rootElement = document.getElementById("root");
 if (rootElement) {
   ReactDOM.createRoot(rootElement).render(
     <React.StrictMode>
-      <Router>
+      <Router basename="/portfolio_react_54683934">
         <Routes>
           <Route path="/*" element={<App />} />
         </Routes>
       </Router>
     </React.StrictMode>,
   );
-};
-
+}
