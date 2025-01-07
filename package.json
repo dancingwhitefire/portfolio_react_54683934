@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "homepage": "https://mysticblackmask.github.io/portfolio-react-54683934",
+  "homepage": "https://mysticblackmask.github.io/portfolio_react_54683934",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
