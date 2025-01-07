@@ -1,0 +1,62 @@
+.social_media {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.social_media a {
+  align-items: center;
+  border: 0.2rem solid var(--main_color);
+  background: transparent;
+  border-radius: 50%;
+  color: var(--main_color);
+  display: inline-flex;
+  font-size: 1.6rem;
+  height: 3.5rem;
+  justify-content: center;
+  margin-top: 1rem;
+  position: relative;
+  transition: 0.2s ease;
+  width: 3.5rem;
+}
+
+.whatsapp_link:hover {
+  color: #fff;
+  background: #25d366;
+  border: none;
+}
+
+.discord_link:hover {
+  color: #fff;
+  background: #5865f2;
+  border: none;
+}
+
+.telegram_link:hover {
+  color: #fff;
+  background: #0088cc;
+  border: none;
+}
+
+.facebook_link:hover {
+  color: #fff;
+  background: #1877f2;
+  border: none;
+}
+
+.linkedin_link:hover {
+  color: #fff;
+  background: #0077b5;
+  border: none;
+}
+
+.github_link:hover {
+  color: #fff;
+  background: #333;
+  border: none;
+}
+
+.twitter_link:hover {
+  color: #fff;
+  background: #1da1f2;
+  border: none;
+}
