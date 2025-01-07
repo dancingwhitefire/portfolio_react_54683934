@@ -18,7 +18,7 @@ const rootElement = document.getElementById("root");
 if (rootElement) {
   ReactDOM.createRoot(rootElement).render(
     <React.StrictMode>
-      <Router basename="/portfolio_react_54683934">
+      <Router>
         <Routes>
           <Route path="/*" element={<App />} />
         </Routes>
