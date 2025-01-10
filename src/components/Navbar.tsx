@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect } from "react";
 import { useResponsiveNavbar } from "../hooks/useResponsiveNavbar";
 import { NavLink } from "react-router-dom";
 import { FaMoon, FaSun, FaPalette } from "react-icons/fa6";
