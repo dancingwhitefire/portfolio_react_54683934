@@ -86,7 +86,7 @@ const Contact = () => {
       <main className={styles.contact}>
         <header className={styles.header_container}>
           <h1 className={styles.header_h2}>
-            <span>//</span> Contact <span>Me</span>
+            <span>//</span> Contact <span>Me!</span>
           </h1>
 
           <SocialMedia />
@@ -113,7 +113,7 @@ const Contact = () => {
                   nameError ? styles.show_message : ""
                 }`}
               >
-                Nome não pode ficar em branco
+                Name cannot be blank
               </div>
             </div>
 
@@ -136,7 +136,7 @@ const Contact = () => {
                   emailError ? styles.show_message : ""
                 }`}
               >
-                Email não pode ficar em branco
+                Email cannot be blank
               </div>
             </div>
           </fieldset>
@@ -161,7 +161,7 @@ const Contact = () => {
                   phoneError ? styles.show_message : ""
                 }`}
               >
-                Telefone não pode ficar em branco
+                Phone cannot be blank
               </div>
             </div>
 
@@ -184,7 +184,7 @@ const Contact = () => {
                   subjectError ? styles.show_message : ""
                 }`}
               >
-                Assunto não pode ficar em branco
+                Subject cannot be blank
               </div>
             </div>
           </fieldset>
