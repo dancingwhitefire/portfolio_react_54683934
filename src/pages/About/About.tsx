@@ -53,19 +53,23 @@ const About = () => {
               <p
                 className={`${styles.textColor} text-[15px] leading-[1.5] text-neutral-300 lg:text-[16px]`}
               >
-                I am a dedicated Full Stack Web Developer with over 6 years of
-                experience, specializing in creating scalable and maintainable
-                applications. My expertise extends across diverse industries,
-                including education, finance, food, and e-commerce. Skilled in
-                algorithms, data structures, and the MVC design pattern, I apply
-                unit and integration testing with TDD to deliver reliable and
-                high-quality code. Committed to best practices, I stay
-                up-to-date with the latest technologies to craft innovative
-                solutions. My journey in the tech field is driven by a deep
-                passion for coding and a desire to make a meaningful impact as a
-                renowned developer. With strong interpersonal skills, I thrive
-                in collaborative environments, ensuring seamless teamwork and
-                successful project outcomes.
+                I am a seasoned Full Stack Developer with over 8 years of
+                experience creating robust and scalable web applications. My
+                expertise spans backend development with Python (Django, Flask)
+                and Go (Golang), and crafting dynamic frontends using React
+                (Next.js), Vue.js (Nuxt.js), and Astro. Skilled in managing
+                databases like PostgreSQL, MySQL, MongoDB, and Redis, I
+                specialize in designing high-performance systems and
+                transitioning architectures to GraphQL for optimized data
+                handling. In my projects, I excel at developing modular
+                microservices for real-time features, authentication, and
+                notifications. I leverage DevOps tools like Docker, Kubernetes,
+                and AWS to ensure seamless CI/CD pipelines, scalability, and
+                reliability. My commitment to quality is reflected in my use of
+                testing frameworks like Jest, Cypress, and Selenium to deliver
+                stable solutions. I thrive in agile team environments,
+                consistently delivering performance-optimized solutions and
+                modern, user-friendly interfaces.
               </p>
             </motion.div>
             <div
