@@ -98,7 +98,7 @@ const Portfolio = () => {
                         <FaExternalLinkAlt className={styles.icon} />
                       </a>
 
-                      <a
+                      {/* <a
                         href={item.linkRepository || ""}
                         className={styles.link}
                         target="blank"
@@ -106,7 +106,7 @@ const Portfolio = () => {
                       >
                         GitHub
                         <FaGithub className={styles.icon} />
-                      </a>
+                      </a> */}
                     </section>
                   </header>
                 </article>
