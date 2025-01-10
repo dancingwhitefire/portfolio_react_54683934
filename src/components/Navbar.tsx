@@ -4,18 +4,6 @@ import { NavLink } from "react-router-dom";
 import { FaMoon, FaSun, FaPalette } from "react-icons/fa6";
 import styles from "./Navbar.module.css";
 import { useTheme } from "../context/ThemeContext";
-import {
-  BiLogoReact,
-  BiLogoRedux,
-  BiLogoTypescript,
-  BiLogoCss3,
-  BiLogoHtml5,
-  BiLogoTailwindCss,
-  BiLogoFigma,
-  BiLogoJavascript,
-} from "react-icons/bi";
-import { SiAntdesign } from "react-icons/si";
-import { TbBrandNextjs } from "react-icons/tb";
 
 const Navbar = () => {
   const [lightMode, setLightMode] = useState<boolean>(false);
@@ -99,7 +87,7 @@ const Navbar = () => {
   return (
     <header className={styles.header}>
       <NavLink to={"/"} className={styles.logo}>
-        &lt; <span className={styles.logo_span}>M.B.M</span>/&gt;
+        &lt; <span className={styles.logo_span}>O.K</span>/&gt;
       </NavLink>
 
       <nav>
