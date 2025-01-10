@@ -12,7 +12,7 @@ const data = [
     image: Portfolio_img1,
     name: "Music Blog",
     description:
-      "Single Page Applictaion(SPA) desenvolvida para criar, editar e visualizar posts com integração ao Firebase e db Firestore. Ele inclui um contexto de autenticação que fornece informações sobre o usuário autenticado para os componentes da aplicação. Nele são armazenados dados de usuários, como imagens, títulos e conteúdo de postagens do Blog.",
+      "Single Page Application (SPA) developed to create, edit and view posts with integration to Firebase and Firestore db. It includes an authentication context that provides information about the authenticated user to the application components. It stores user data, such as images, titles and content of Blog posts.",
     technologies: [
       "React",
       "React Router Dom",
@@ -30,7 +30,7 @@ const data = [
     image: Portfolio_img3,
     name: "Food-Express",
     description:
-      "Food-Express é um aplicativo de entrega de alimentos que oferece uma experiência completa tanto para os clientes quanto para os restaurantes. Inspirado nas funcionalidades do iFood. O sistema inclui uma interface de usuário moderna e intuitiva, um robusto sistema de carrinho de compras e autenticação segura.",
+      "Food-Express is a food delivery app that offers a complete experience for both customers and restaurants. Inspired by the functionalities of iFood, the system includes a modern and intuitive user interface, a robust shopping cart system and secure authentication.",
     technologies: [
       "Next.14",
       "NextAuth.js",
@@ -52,7 +52,7 @@ const data = [
     image: Portfolio_img2,
     name: "BarberBlend",
     description:
-      "Plataforma de agendamento online que simplifica o processo de reserva de horários em diversas barbearias. Neste projeto, implementei uma funcionalidade de agendamento e cancelamento intuitiva e sincronizada, permitindo aos usuários marcar e desmarcar serviços de forma fácil e eficiente",
+      "Online scheduling platform that simplifies the process of booking appointments at various barbershops. In this project, I implemented an intuitive and synchronized scheduling and cancellation functionality, allowing users to schedule and cancel services easily and efficiently.",
     technologies: [
       "Next.14",
       "Typescript",
@@ -71,9 +71,9 @@ const data = [
   {
     id: 6,
     image: Portfolio_img6,
-    name: "KIMININU'S PIZZARIA",
+    name: "KIMININU'S PIZZERIA",
     description:
-      "Projeto de delivery de pizzas desenvolvido como Freelancer, com foco em facilitar os pedidos de pizza na comunidade. Este sistema permite que os usuários acessem o cardápio, personalizem seus pedidos e enviem as informações diretamente para o WhatsApp do restaurante para finalização do pedido.",
+      "Pizza delivery project developed as a freelancer, focused on facilitating pizza orders in the community. This system allows users to access the menu, customize their orders and send the information directly to the restaurant's WhatsApp to complete the order.",
     technologies: [
       "Next.js",
       "Typescript",
@@ -94,7 +94,7 @@ const data = [
     image: Portfolio_img4,
     name: "Gabrielle Medeiros",
     description:
-      "Este é um projeto Freelancer desenvolvido para o salão de beleza Gabrielle Medeiros. O objetivo do projeto foi criar uma landing page moderna e funcional, destacando os serviços oferecidos pelo salão, com foco na especialidade de alisamento personalizado.",
+      "This is a freelance project developed for the Gabrielle Medeiros beauty salon. The goal of the project was to create a modern and functional landing page, highlighting the services offered by the salon, with a focus on the specialty of personalized straightening.",
     technologies: [
       "Next.14",
       "React",
@@ -116,7 +116,7 @@ const data = [
     image: Portfolio_img5,
     name: "DEVTUBE PLAYLISTS",
     description:
-      "Plataforma de exibição de playlists sobre programação selecionadas do YouTube. Utilizando React e Zustand, implementei uma interface dinâmica e intuitiva, proporcionando aos usuários uma experiência fluida na navegação. Os vídeos são gerenciados por uma API personalizada que criei e armazenei no JSONPlaceholder.",
+      "A platform for displaying curated YouTube playlists. Using React and Zustand, I implemented a dynamic and intuitive interface, providing users with a fluid browsing experience. The videos are managed by a custom API that I created and stored in the JSONPlaceholder.",
     technologies: [
       "React",
       "Typescript",
@@ -137,9 +137,9 @@ const data = [
   {
     id: 5,
     image: Portfolio_img0,
-    name: "TEST TÉCNICO - TO DO LIST",
+    name: "TECHNICAL TEST - TO DO LIST",
     description:
-      "Teste técnico que conclui para uma vaga de desenvolvedor front-end jr, uma Aplicação de To-Do List desenvolvida utilizando o Next.js App Router e SCSS para estilização, com layout responsivo e mobile-friendly, além disso, ao retornar à aplicação, todos os dados de tarefas e o nome do usuário são persistidos no LocalStorage, garantindo que as informações não sejam perdidas ao recarregar a página.",
+      "Technical test completed for a junior front-end developer position, a To-Do List Application developed using Next.js App Router and SCSS for styling, with responsive and mobile-friendly layout, in addition, when returning to the application, all task data and the user's name are persisted in LocalStorage, ensuring that the information is not lost when reloading the page.",
     technologies: [
       "Next.js",
       "App Router",

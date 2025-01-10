@@ -1,8 +1,10 @@
 import Transition from "../../components/Transition";
 import { motion } from "framer-motion";
+import styles from "./About.module.css";
 import { iconsFront, iconsBack, iconsDev } from "../../components/Skills";
 import GitHubCalendar from "react-github-calendar";
-
+import { useContext } from "react";
+import { ThemeContext } from "../../context/ThemeContext";
 const container = {
   hidden: { opacity: 1, scale: 0 },
   visible: {
@@ -24,12 +26,18 @@ const item = {
 };
 
 const About = () => {
+  const color = useContext(ThemeContext);
+  console.log(color);
   return (
     <Transition onAnimationComplete={() => {}}>
-      <main className="mt-40 flex flex-row flex-nowrap items-stretch justify-center gap-10 px-10">
-        <section className="w-1/2 items-center justify-center rounded-xl border-[1px] border-solid border-white/10 bg-[linear-gradient(110deg,#1f242d,45%,#2a3a4a,55%,#1f242d)] bg-[length:400%_100%] bg-[position:50%_50%] px-16 py-24 text-sm transition-colors lg:w-3/5">
+      <main className="mt-40 flex flex-row flex-nowrap items-stretch justify-center gap-10 px-10 pb-10">
+        <section
+          className={`w-1/2 items-center justify-center rounded-xl border-[1px] border-solid ${color?.mainColor === "#dc2626" || undefined ? "border-black/10 bg-[linear-gradient(110deg,#f5faff,45%,#e6f0f7,55%,#f5faff)]" : "border-white/10 bg-[linear-gradient(110deg,#1f242d,45%,#2a3a4a,55%,#1f242d)]"} bg-[length:400%_100%] bg-[position:50%_50%] px-16 py-24 text-sm transition-colors lg:w-3/5`}
+        >
           <header className="flex flex-col gap-2">
-            <h1 className="bg-gradient-to-b from-[#0ef] to-white bg-clip-text text-5xl font-semibold text-transparent">
+            <h1
+              className={`${styles.headerColor} text-5xl font-semibold text-transparent`}
+            >
               Who am I
             </h1>
 
@@ -42,7 +50,9 @@ const About = () => {
                 ease: [0.2, 0, 0.2, 1],
               }}
             >
-              <p className="text-[15px] leading-[1.5] text-neutral-300 lg:text-[16px]">
+              <p
+                className={`${styles.textColor} text-[15px] leading-[1.5] text-neutral-300 lg:text-[16px]`}
+              >
                 I am a dedicated Full Stack Web Developer with over 6 years of
                 experience, specializing in creating scalable and maintainable
                 applications. My expertise extends across diverse industries,
@@ -62,14 +72,20 @@ const About = () => {
               style={{
                 textAlign: "center",
                 padding: "2rem",
-                backgroundColor: "#1c1e22", // A darker grayish background
+                backgroundColor:
+                  color?.mainColor === "#dc2626" || undefined
+                    ? "rgb(213, 227, 228)"
+                    : "#1c1e22", // A darker grayish background
                 borderRadius: "12px",
                 boxShadow: "0px 4px 8px rgba(0, 0, 0, 0.2)", // Subtle shadow for depth
               }}
             >
               <h2
                 style={{
-                  color: "#e6edf3", // Soft white for better contrast
+                  color:
+                    color?.mainColor === "#dc2626" || undefined
+                      ? "#1f242d"
+                      : "#f0f3fd", // Soft white for better contrast
                   fontFamily: "'Segoe UI', Tahoma, Geneva, Verdana, sans-serif",
                   marginBottom: "1.5rem",
                   fontSize: "1.8rem",
@@ -85,7 +101,12 @@ const About = () => {
                 }}
                 theme={{
                   light: ["hsl(0, 0%, 92%)", "firebrick"],
-                  dark: ["#333", "rgb(18, 170, 184)"],
+                  dark: [
+                    color?.mainColor === "#dc2626" || undefined
+                      ? "#f0f3fd"
+                      : "#1f242d",
+                    color?.mainColor || "rgb(18, 170, 184)",
+                  ],
                 }}
                 showWeekdayLabels={true} // Show the weekday labels
                 blockSize={14} // Slightly larger blocks
@@ -93,7 +114,6 @@ const About = () => {
                 blockMargin={5} // Increased spacing between blocks
                 style={{
                   margin: "auto",
-                  border: "1px solid #30363d",
                   borderRadius: "10px",
                   padding: "1.2rem",
                   maxWidth: "90%", // Responsive sizing
@@ -104,9 +124,13 @@ const About = () => {
         </section>
 
         <section className="flex w-1/2 flex-col items-center justify-between lg:w-2/5">
-          <div className="inline-flex w-full items-center justify-center rounded-xl border-[1px] border-solid border-white/10 bg-[linear-gradient(110deg,#1f242d,45%,#2a3a4a,55%,#1f242d)] bg-[length:400%_100%] bg-[position:50%_50%] py-24 text-sm transition-colors">
+          <div
+            className={`inline-flex w-full items-center justify-center rounded-xl border-[1px] border-solid ${color?.mainColor === "#dc2626" || undefined ? "border-black/10 bg-[linear-gradient(110deg,#f5faff,45%,#e6f0f7,55%,#f5faff)]" : "border-white/10 bg-[linear-gradient(110deg,#1f242d,45%,#2a3a4a,55%,#1f242d)]"} bg-[position:50%_50%] py-24 text-sm transition-colors`}
+          >
             <header>
-              <h2 className="mb-7 border-solid bg-gradient-to-b from-[#0ef] to-white bg-clip-text text-3xl font-semibold text-transparent">
+              <h2
+                className={`mb-7 border-solid text-3xl font-semibold text-transparent ${styles.headerColor}`}
+              >
                 Frontend Skills:
               </h2>
 
@@ -123,7 +147,9 @@ const About = () => {
                       variants={item}
                       className="flex flex-col items-center"
                     >
-                      <span className="text-center text-xl text-white">
+                      <span
+                        className={`${styles.textColor} text-center text-xl`}
+                      >
                         {icon.name}
                       </span>
                       <icon.img
@@ -135,7 +161,9 @@ const About = () => {
                 })}
               </motion.ul>
 
-              <h2 className="mb-7 mt-10 border-solid bg-gradient-to-b from-[#0ef] to-white bg-clip-text text-3xl font-semibold text-transparent">
+              <h2
+                className={`mb-7 mt-10 border-solid ${styles.headerColor} text-3xl font-semibold text-transparent`}
+              >
                 Backend Skills:
               </h2>
 
@@ -152,7 +180,9 @@ const About = () => {
                       variants={item}
                       className="flex flex-col items-center"
                     >
-                      <span className="text-center text-xl text-white">
+                      <span
+                        className={`text-center text-xl ${styles.textColor}`}
+                      >
                         {icon.name}
                       </span>
                       <icon.img
@@ -164,7 +194,9 @@ const About = () => {
                 })}
               </motion.ul>
 
-              <h2 className="mb-7 mt-10 border-solid bg-gradient-to-b from-[#0ef] to-white bg-clip-text text-3xl font-semibold text-transparent">
+              <h2
+                className={`mb-7 mt-10 border-solid ${styles.headerColor} text-3xl font-semibold text-transparent`}
+              >
                 DevOps Skills:
               </h2>
 
@@ -181,7 +213,9 @@ const About = () => {
                       variants={item}
                       className="flex flex-col items-center"
                     >
-                      <span className="text-center text-xl text-white">
+                      <span
+                        className={`text-center text-xl ${styles.textColor}`}
+                      >
                         {icon.name}
                       </span>
                       <icon.img
