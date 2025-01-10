@@ -1,0 +1,9 @@
+.headerColor {
+  background: linear-gradient(to bottom, var(--main_color), var(--text_color));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.textColor {
+  color: var(--text_color);
+}
