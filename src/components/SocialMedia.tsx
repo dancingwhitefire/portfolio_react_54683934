@@ -30,18 +30,8 @@ const SocialMedia = () => {
     },
     {
       icon: <FaLinkedinIn />,
-      url: "https://www.linkedin.com/in/mysticblackmask",
+      url: "https://www.linkedin.com/in/omar-kadis-82b729335/",
       class: styles.linkedin_link,
-    },
-    {
-      icon: <FaTwitter />,
-      url: "https://twitter.com/mysticblackmask",
-      class: styles.twitter_link,
-    },
-    {
-      icon: <FaFacebook />,
-      url: "https://www.facebook.com/mysticblackmask",
-      class: styles.facebook_link,
     },
     {
       icon: <FaGithub />,
