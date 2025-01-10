@@ -17,7 +17,7 @@ const Home = () => {
               Transforming Ideas into <span>Code</span>
             </h3>
 
-            <h1 className={styles.animate_h1}>BlackMask</h1>
+            <h1 className={styles.animate_h1}>Omar Kadis</h1>
 
             <div className={styles.transparent_text}>
               <h3 className={styles.animation_text}>Fullstack Developer</h3>
@@ -27,7 +27,7 @@ const Home = () => {
 
             <div className={styles.btn_box}>
               <a
-                href="./cv/blackmask.pdf"
+                href="./cv/Omar-Kadis.pdf"
                 download
                 className={styles.btn}
                 target="blank"
@@ -48,7 +48,7 @@ const Home = () => {
               ease: [0.2, 0, 0.2, 1],
             }}
           >
-            <img src={Home_img} alt="Imagem de I.A de Israel Kilday" />
+            <img src={Home_img} alt="omar kadis" />
           </motion.div>
         </section>
       </Transition>
