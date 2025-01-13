@@ -1,6 +1,5 @@
 import styles from "./Home.module.css";
 import Transition from "../../components/Transition";
-import Home_img from "../../../public/imgs/home_test_img_2.0.png";
 import ParticlesBackground from "../../components/ParticlesBackground";
 import { motion } from "framer-motion";
 import SocialMedia from "../../components/SocialMedia";
@@ -47,9 +46,7 @@ const Home = () => {
               delay: 0.7,
               ease: [0.2, 0, 0.2, 1],
             }}
-          >
-            <img src={Home_img} alt="omar kadis" />
-          </motion.div>
+          />
         </section>
       </Transition>
     </main>
