@@ -35,7 +35,7 @@ const SocialMedia = () => {
     },
     {
       icon: <FaGithub />,
-      url: "https://github.com/mysticblackmask",
+      url: "https://github.com/dancingwhitefire",
       class: styles.github_link,
     },
   ];
