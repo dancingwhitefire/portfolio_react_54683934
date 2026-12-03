@@ -65,7 +65,7 @@ const Navbar = () => {
   }, [selectedColor]);
 
   const handleAudioDoubleClick = () => {
-    const audio = new Audio("/sounds/double_click.mp3");
+    const audio = new Audio(`${import.meta.env.BASE_URL}sounds/double_click.mp3`);
 
     if (soundClick) {
       audio.pause();
@@ -75,7 +75,7 @@ const Navbar = () => {
   };
 
   const handleAudioButtonClick = () => {
-    const audio = new Audio("/sounds/button_click.mp3");
+    const audio = new Audio(`${import.meta.env.BASE_URL}sounds/button_click.mp3`);
 
     if (soundClick) {
       audio.pause();
