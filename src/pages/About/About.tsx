@@ -98,7 +98,7 @@ const About = () => {
                 My GitHub Contributions
               </h2>
               <GitHubCalendar
-                username="mysticblackmask"
+                username="dancingwhitefire"
                 colorScheme="dark"
                 labels={{
                   totalCount: "{{count}} contributions in the last year",
